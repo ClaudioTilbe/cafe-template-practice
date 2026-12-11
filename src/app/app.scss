@@ -1,0 +1,105 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.site {
+  width: min(1200px, calc(100% - 80px));
+
+  margin: 0 auto;
+
+  background: #f5eee5;
+
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+}
+
+
+// ==========================================
+// TOP BAR
+// ==========================================
+
+.topbar {
+  min-height: 48px;
+
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #3b2419;
+  color: #e8d8c8;
+
+
+  &__message {
+    margin: 0;
+
+    font-size: 0.75rem;
+    letter-spacing: 0.3px;
+  }
+
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+
+    a {
+      width: 28px;
+      height: 28px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 50%;
+
+      text-decoration: none;
+
+      transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+
+
+      img {
+        width: 14px;
+        height: 14px;
+
+        object-fit: contain;
+      }
+
+
+      &:hover {
+        background: #e0a458;
+        border-color: #e0a458;
+
+        transform: translateY(-2px);
+      }
+    }
+  }
+}
+
+
+// ==========================================
+// RESPONSIVE
+// ==========================================
+
+@media (max-width: 700px) {
+
+  .site {
+    width: calc(100% - 30px);
+  }
+
+
+  .topbar {
+    padding: 0 1rem;
+
+
+    &__message {
+      font-size: 0.65rem;
+    }
+  }
+}

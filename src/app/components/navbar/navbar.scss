@@ -1,0 +1,180 @@
+.navbar {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 1.2rem 4rem;
+
+  background: #f3e9dc;
+  font-family: 'Montserrat', sans-serif;
+
+  // ==========================================
+  // LOGO
+  // ==========================================
+
+  &__logo {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex-shrink: 0;
+
+    color: #2b1c14;
+
+    &-title {
+
+      font-family: 'Cormorant Garamond', serif;
+
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 0.85;
+
+      letter-spacing: -0.5px;
+    }
+
+    &-subtitle {
+
+      margin-top: 0.35rem;
+
+      font-family: 'Montserrat', sans-serif;
+
+      font-size: 0.55rem;
+      font-weight: 500;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
+
+      color: #8a6a55;
+    }
+  }
+
+
+  // ==========================================
+  // LINKS
+  // ==========================================
+
+  &__links {
+
+    display: flex;
+    align-items: center;
+
+    gap: 2rem;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+    a {
+
+      white-space: nowrap;
+
+      text-decoration: none;
+
+      color: #2b1c14;
+
+      font-family: 'Montserrat', sans-serif;
+
+      font-size: 0.85rem;
+      font-weight: 500;
+
+      transition: color 0.2s;
+
+      &:hover {
+        color: #c08552;
+      }
+    }
+  }
+
+
+  // ==========================================
+  // CTA
+  // ==========================================
+
+  &__cta {
+
+    flex-shrink: 0;
+
+    background: #c08552;
+
+    color: #fff;
+
+    border: none;
+
+    padding: 0.7rem 1.6rem;
+
+    border-radius: 30px;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+
+    &:hover {
+      background: #a8703f;
+    }
+  }
+}
+
+
+// ==============================================
+// TABLET
+// ==============================================
+
+@media (max-width: 1000px) {
+
+  .navbar {
+
+    padding: 1.2rem 2rem;
+
+    &__links {
+
+      gap: 1.2rem;
+
+      a {
+        font-size: 0.75rem;
+      }
+    }
+
+    &__cta {
+
+      padding: 0.65rem 1.2rem;
+
+      font-size: 0.72rem;
+    }
+  }
+}
+
+
+// ==============================================
+// TABLET PEQUEÑO
+// ==============================================
+
+@media (max-width: 850px) {
+
+  .navbar {
+
+    padding: 1rem 1.5rem;
+
+    &__links {
+
+      gap: 0.8rem;
+
+      a {
+        font-size: 0.68rem;
+      }
+    }
+
+    &__cta {
+      display: none;
+    }
+  }
+}

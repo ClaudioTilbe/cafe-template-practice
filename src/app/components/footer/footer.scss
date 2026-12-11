@@ -1,0 +1,71 @@
+// ==========================================
+// FOOTER
+// ==========================================
+
+.footer {
+
+  min-height: 48px;
+
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #3b2419;
+
+  color: #e8d8c8;
+}
+
+
+// ==========================================
+// COPYRIGHT
+// ==========================================
+
+.footer__copyright {
+
+  margin: 0;
+
+  font-size: 0.7rem;
+
+  letter-spacing: 0.3px;
+
+  opacity: 0.8;
+}
+
+
+// ==========================================
+// TAGLINE
+// ==========================================
+
+.footer__tagline {
+
+  margin: 0;
+
+  font-size: 0.7rem;
+
+  letter-spacing: 0.5px;
+
+  color: #e8d8c8;
+}
+
+
+// ==========================================
+// RESPONSIVE
+// ==========================================
+
+@media (max-width: 700px) {
+
+  .footer {
+
+    padding: 0 1rem;
+  }
+
+
+  .footer__copyright,
+  .footer__tagline {
+
+    font-size: 0.6rem;
+  }
+
+}
